@@ -1,7 +1,7 @@
 import { Illustration } from "./illustration";
 import { Footer } from "./footer";
 
-export function PageData({ data }: {  any }) {
+export function PageData({ data }: { data: any }) {
   const date = new Date().toISOString();
   
   // Добавляем защитные проверки
